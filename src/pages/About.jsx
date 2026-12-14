@@ -4,6 +4,7 @@ import { internships } from '../data/internships';
 import SectionHeading from '../components/SectionHeading';
 import InternshipCard from '../components/InternshipCard';
 import TechnicalSkills from '../components/TechnicalSkills';
+import Achievements from '../components/Achievements';
 import { getAboutProfilePhoto } from '../utils/profilePhoto';
 import { usePageTitle } from '../hooks/usePageTitle';
 import './About.css';
@@ -98,6 +99,9 @@ export default function About() {
 
       {/* Technical Skills */}
       <TechnicalSkills compactPadding noTopBorder />
+
+      {/* Achievements & Recognition */}
+      <Achievements noTopBorder />
 
       <div className="container">
         {/* Practical Experience / Internships */}
