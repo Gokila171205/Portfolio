@@ -3,6 +3,7 @@ import { ArrowRight, MapPin, Compass } from 'lucide-react';
 import { internships } from '../data/internships';
 import SectionHeading from '../components/SectionHeading';
 import InternshipCard from '../components/InternshipCard';
+import TechnicalSkills from '../components/TechnicalSkills';
 import { getAboutProfilePhoto } from '../utils/profilePhoto';
 import { usePageTitle } from '../hooks/usePageTitle';
 import './About.css';
@@ -93,7 +94,12 @@ export default function About() {
             </figure>
           </div>
         </section>
+      </div>
 
+      {/* Technical Skills */}
+      <TechnicalSkills compactPadding noTopBorder />
+
+      <div className="container">
         {/* Practical Experience / Internships */}
         <section className="about-experience">
           <div className="about-exp-header">

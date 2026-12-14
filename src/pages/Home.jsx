@@ -5,6 +5,7 @@ import { internships } from '../data/internships';
 import SectionHeading from '../components/SectionHeading';
 import ProjectCard from '../components/ProjectCard';
 import InternshipCard from '../components/InternshipCard';
+import TechnicalSkills from '../components/TechnicalSkills';
 import { getAboutProfilePhoto } from '../utils/profilePhoto';
 import { usePageTitle } from '../hooks/usePageTitle';
 import './Home.css';
@@ -168,6 +169,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Technical Skills */}
+      <TechnicalSkills />
 
       {/* 02 / About & Internships Preview */}
       <section className="home-section home-section-tinted">
